@@ -58,3 +58,29 @@ main,
     margin:50px auto;
     padding:5px;
 }
+/* nav Related style here */
+nav{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.nav-logo{
+    display: flex;
+    align-items: center;
+}
+.nav-title{
+    margin-left:15px;
+    font-size:2.25rem;
+    font-weight: 800; 
+}
+.nav-link > ul{
+ display: flex;
+ list-style:none;
+
+}
+.nav-link li a{
+ margin-left:44px;
+ color: #424247;
+font-size:1.12rem;
+font-weight: 400; 
+}
