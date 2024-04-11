@@ -84,3 +84,34 @@ nav{
 font-size:1.12rem;
 font-weight: 400; 
 }
+/* This is Banner Style Here */
+.banner{
+    text-align: center;
+    margin-top:50px;
+    padding:106px 0;
+    background-size:cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-image: url(../Images/Group\ 13\ \(1\)\ \(1\).png);
+}
+.banner-title{
+    color: white;
+    font-size:4rem;
+    font-weight: 800; 
+}
+.banner-input-field form{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    background-color:#ffffff54;
+    padding:20px;
+    max-width:800px;
+    margin:48px auto;
+}
+.banner-input-field select{
+    width:174px;
+    padding: 16px;
+    border-radius:8px;
+    margin:10px; 
+  
+}
