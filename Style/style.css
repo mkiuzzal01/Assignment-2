@@ -115,3 +115,20 @@ font-weight: 400;
     margin:10px; 
   
 }
+/* Our Popular Trip Section Style */
+.Our-Popular-trip{
+    margin-top:100px;
+    display: flex;
+    justify-content: space-around;
+}
+.Our-Popular-Trip-Content{
+    padding:20px;
+}
+
+.Popular-trip-list{
+    padding:15px;
+}
+.Our-Popular-Trip-Image img{
+    padding-top:20px;
+    width:auto;
+}
