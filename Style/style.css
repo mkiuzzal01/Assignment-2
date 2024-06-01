@@ -132,3 +132,37 @@ font-weight: 400;
     padding-top:20px;
     width:auto;
 }
+/* This is Chose Your Destination Style Here */
+.Chose-Destination{
+    margin-top:100px;
+}
+.Destination-Content{
+    text-align: center;
+}
+.Destination-Description{
+    color: rgba(19, 19, 24, 0.70); 
+}
+.Chose-Destination-images{
+    margin-top:48px;
+    display: grid;
+    gap:24px;
+}
+
+.img-row-1{
+    display: grid;
+    gap:24px;
+    grid-template-columns:repeat(2,1fr);
+    
+}
+.img-row-2{
+    display: grid;
+    gap:24px;
+    grid-template-columns:repeat(3,1fr);
+
+}
+.img-row-3{
+    display: grid;
+    gap:24px;
+    grid-template-columns:repeat(2,1fr);
+
+}
