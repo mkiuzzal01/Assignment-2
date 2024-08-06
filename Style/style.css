@@ -277,3 +277,26 @@ font-weight: 800;
     text-align: center;
     margin-top:62px;
 }
+/* Simple Perfect Place Style Here */
+.Simple-Perfect-place{
+    margin-top:100px;
+    justify-content: space-between;
+    display: flex;
+
+}
+.Simple-Perfect-place-Content{
+    margin-bottom:24px;
+}
+.place-Description{
+    color: #5A5A5D;
+}
+.place-list{
+padding:20px;
+color: #131318;
+font-size:1rem;
+font-weight: 700;
+line-height: 26px; 
+}
+.Simple-Perfect-Place-Images img{
+    width:auto;
+}
