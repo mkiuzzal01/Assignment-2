@@ -328,3 +328,55 @@ line-height: 26px;
 .Recent-Visited-Content{
     margin-top:50px;
 }
+/* This is News Letter Style */
+.News-Letter{
+    margin-top:50px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.Input-Field{
+    padding:40px;
+    border-radius: 16px;
+    border: 1px #FF5400 solid;
+    margin:10px;
+}
+.News-Letter-Images{
+    position:relative;
+}
+.News-Letter-Images img{
+    padding:24px;  
+}
+
+.Input-Field .input-text,.input-email,.Subscribe-btn{
+    width:393px;
+    height:52px;
+    border-radius:8px;
+    padding:16px;
+    margin:16px;
+}
+.Subscribe-btn{
+   background-color: #FF5400;
+   color: white;
+   font-size:1rem;
+    font-weight: 800;
+    border: none;
+}
+.token{
+    bottom:18px;
+    left:355px;
+    position:absolute;
+    padding:30px;
+    text-align: center;
+    width:324px;
+    height:120px;
+    background-color:#FF5400;
+    transform: rotate(-19.63deg);
+    transform-origin: 0 0; 
+    border-radius: 16px
+}
+.token-discount{
+color: white;
+font-size:2rem;
+font-weight: 800;
+}
