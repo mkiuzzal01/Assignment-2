@@ -414,5 +414,30 @@ footer{
     .Simple-Perfect-Place-Images img{
         width:100%;
     }
+    .img-row-1,
+    .img-row-2,
+    .img-row-3,
+    .card-row-1,
+    .visited-img-row-1,
+    .visited-img-row-2,
+    .visited-img-row-3{
+        grid-template-columns:repeat(1,1fr);    
+    }
+    .Input-Field .input-text,.input-email,.Subscribe-btn{
+        width:288px;
+        height:52px;
+        border-radius:8px;
+        padding:16px;
+        margin:16px;
+    }
 
+    .token{
+        bottom:18px;
+        left:35px;
+        padding:30px;
+        width:324px;
+        height:120px;
+
+    }
 }
+
