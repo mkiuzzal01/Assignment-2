@@ -441,3 +441,18 @@ footer{
     }
 }
 
+/* Tablet device */
+@media screen and (Min-width:578px)  and (Max-width:960px){
+    nav,
+    .Our-Popular-trip,
+    .Simple-Perfect-place{
+        flex-direction: column;
+        align-items: center;
+    
+    }
+    .News-Letter{
+        flex-direction: column-reverse;
+    }
+
+
+}
