@@ -454,5 +454,18 @@ footer{
         flex-direction: column-reverse;
     }
 
-
+    .Destination-img,
+    .News-Letter-Images img,
+    .Our-Popular-Trip-Image img,
+    .Simple-Perfect-Place-Images img{
+        width:100%;
+    }
+    .img-row-1,
+    .img-row-2,
+    .img-row-3,
+    .visited-img-row-1,
+    .visited-img-row-2,
+    .visited-img-row-3{
+        grid-template-columns:repeat(1,1fr); 
+    }
 }
